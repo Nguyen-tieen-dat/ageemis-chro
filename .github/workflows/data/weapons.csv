@@ -1,0 +1,177 @@
+Ma,Ten,Do_hiem,Sat_thuong,Toc_do_don_giay,Day_lui_px,Do_ben_toi_da,Tam_px,Bi_dong,Chu_dong,Block_giam_sat_thuong_du_kien_%,Dieu_kien_nut_Block,Muc_phu,Do_hiem_hien_thi,Mo_nut_block
+K01-V01,Kiếm đơn Cỡ nhỏ,F,20.4,1.42,27,90,119,P01,A01,18,Độ hiếm B trở lên,+,F+,Không
+K01-V02,Kiếm đơn Cỡ lớn,SB,30.0,0.96,44,115,147,P01,A01,23,Độ hiếm B trở lên,giữa,SB,Có
+K01-V03,Kiếm đơn Trường,B,25.2,1.08,36,100,175,P01,A01,20,Độ hiếm B trở lên,giữa,B,Có
+K01-V04,Kiếm đơn Đoản,E,21.6,1.38,29,90,112,P01,A01,17,Độ hiếm B trở lên,giữa,E,Không
+K01-V05,Kiếm đơn Mảnh,D,22.1,1.34,27,90,154,P01,A01,18,Độ hiếm B trở lên,+,D+,Không
+K01-V06,Kiếm đơn Bản rộng,S,27.6,1.06,42,115,140,P01,A01,23,Độ hiếm B trở lên,giữa,S,Có
+K01-V07,Kiếm đơn Cong,S,26.4,1.2,34,100,147,P01,A01,20,Độ hiếm B trở lên,giữa,S,Có
+K01-V08,Kiếm đơn Răng cưa,A,27.8,1.09,36,105,133,P01,A01,21,Độ hiếm B trở lên,+,A+,Có
+K01-V09,Kiếm đơn Phân khúc,S,26.9,1.13,37,100,165,P01,A01,21,Độ hiếm B trở lên,giữa,S,Có
+K01-V10,Kiếm đơn Sinh vật,SA,28.8,1.1,41,110,147,P01,A01,22,Độ hiếm B trở lên,giữa,SA,Có
+K01-V11,Kiếm đơn Tinh thể,SSA,30.0,1.2,39,115,154,P01,A01,23,Độ hiếm B trở lên,+,SSA+,Có
+K02-V01,Song kiếm Cỡ nhỏ,F,14.4,2.12,16,76,98,P02,A02,13,Độ hiếm B trở lên,giữa,F,Không
+K02-V02,Song kiếm Cỡ lớn,SB,21.2,1.44,26,98,121,P02,A02,18,Độ hiếm B trở lên,-,SB-,Có
+K02-V03,Song kiếm Trường,B,17.9,1.62,21,85,144,P02,A02,15,Độ hiếm B trở lên,-,B-,Có
+K02-V04,Song kiếm Đoản,E,15.3,2.07,17,76,92,P02,A02,12,Độ hiếm B trở lên,giữa,E,Không
+K02-V05,Song kiếm Mảnh,D,15.6,2.02,16,76,127,P02,A02,13,Độ hiếm B trở lên,giữa,D,Không
+K02-V06,Song kiếm Bản rộng,S,19.5,1.58,25,98,115,P02,A02,18,Độ hiếm B trở lên,-,S-,Có
+K02-V07,Song kiếm Cong,S,18.7,1.8,20,85,121,P02,A02,15,Độ hiếm B trở lên,giữa,S,Có
+K02-V08,Song kiếm Răng cưa,A,19.7,1.64,21,89,109,P02,A02,16,Độ hiếm B trở lên,+,A+,Có
+K02-V09,Song kiếm Phân khúc,S,19.0,1.69,22,85,136,P02,A02,16,Độ hiếm B trở lên,giữa,S,Có
+K02-V10,Song kiếm Sinh vật,SA,20.4,1.66,24,94,121,P02,A02,17,Độ hiếm B trở lên,giữa,SA,Có
+K02-V11,Song kiếm Tinh thể,SSA,21.2,1.8,23,98,127,P02,A02,18,Độ hiếm B trở lên,giữa,SSA,Có
+K03-V01,Tam kiếm Cỡ nhỏ,F,12.8,2.36,14,81,106,P03,A03,11,Độ hiếm B trở lên,giữa,F,Không
+K03-V02,Tam kiếm Cỡ lớn,SB,18.8,1.6,23,103,131,P03,A03,16,Độ hiếm B trở lên,-,SB-,Có
+K03-V03,Tam kiếm Trường,B,15.8,1.8,19,90,156,P03,A03,13,Độ hiếm B trở lên,-,B-,Có
+K03-V04,Tam kiếm Đoản,E,13.5,2.3,15,81,100,P03,A03,10,Độ hiếm B trở lên,giữa,E,Không
+K03-V05,Tam kiếm Mảnh,D,13.8,2.24,14,81,138,P03,A03,11,Độ hiếm B trở lên,-,D-,Không
+K03-V06,Tam kiếm Bản rộng,S,17.2,1.76,22,103,125,P03,A03,16,Độ hiếm B trở lên,-,S-,Có
+K03-V07,Tam kiếm Cong,S,16.5,2.0,18,90,131,P03,A03,13,Độ hiếm B trở lên,giữa,S,Có
+K03-V08,Tam kiếm Răng cưa,A,17.4,1.82,19,94,119,P03,A03,14,Độ hiếm B trở lên,giữa,A,Có
+K03-V09,Tam kiếm Phân khúc,S,16.8,1.88,20,90,148,P03,A03,14,Độ hiếm B trở lên,-,S-,Có
+K03-V10,Tam kiếm Sinh vật,SA,18.0,1.84,22,99,131,P03,A03,15,Độ hiếm B trở lên,-,SA-,Có
+K03-V11,Tam kiếm Tinh thể,SSA,18.8,2.0,21,103,138,P03,A03,16,Độ hiếm B trở lên,-,SSA-,Có
+K04-V01,Kiếm lửa Cỡ nhỏ,F,19.6,1.36,22,90,119,P04,A04,18,Độ hiếm B trở lên,giữa,F,Không
+K04-V02,Kiếm lửa Cỡ lớn,SB,28.8,0.92,36,115,147,P04,A04,23,Độ hiếm B trở lên,giữa,SB,Có
+K04-V03,Kiếm lửa Trường,B,24.2,1.03,29,100,175,P04,A04,20,Độ hiếm B trở lên,-,B-,Có
+K04-V04,Kiếm lửa Đoản,E,20.7,1.32,24,90,112,P04,A04,17,Độ hiếm B trở lên,-,E-,Không
+K04-V05,Kiếm lửa Mảnh,D,21.2,1.29,22,90,154,P04,A04,18,Độ hiếm B trở lên,giữa,D,Không
+K04-V06,Kiếm lửa Bản rộng,S,26.4,1.01,35,115,140,P04,A04,23,Độ hiếm B trở lên,-,S-,Có
+K04-V07,Kiếm lửa Cong,S,25.3,1.15,28,100,147,P04,A04,20,Độ hiếm B trở lên,giữa,S,Có
+K04-V08,Kiếm lửa Răng cưa,A,26.7,1.05,29,105,133,P04,A04,21,Độ hiếm B trở lên,+,A+,Có
+K04-V09,Kiếm lửa Phân khúc,S,25.8,1.08,31,100,165,P04,A04,21,Độ hiếm B trở lên,-,S-,Có
+K04-V10,Kiếm lửa Sinh vật,SA,27.6,1.06,34,110,147,P04,A04,22,Độ hiếm B trở lên,-,SA-,Có
+K04-V11,Kiếm lửa Tinh thể,SSA,28.8,1.15,32,115,154,P04,A04,23,Độ hiếm B trở lên,giữa,SSA,Có
+K05-V01,Kiếm điện Cỡ nhỏ,F,18.7,1.42,21,90,119,P05,A05,16,Độ hiếm B trở lên,giữa,F,Không
+K05-V02,Kiếm điện Cỡ lớn,SB,27.5,0.96,34,115,147,P05,A05,21,Độ hiếm B trở lên,-,SB-,Có
+K05-V03,Kiếm điện Trường,C,23.1,1.08,27,100,175,P05,A05,18,Độ hiếm B trở lên,giữa,C,Không
+K05-V04,Kiếm điện Đoản,E,19.8,1.38,22,90,112,P05,A05,15,Độ hiếm B trở lên,-,E-,Không
+K05-V05,Kiếm điện Mảnh,D,20.2,1.34,21,90,154,P05,A05,16,Độ hiếm B trở lên,-,D-,Không
+K05-V06,Kiếm điện Bản rộng,S,25.3,1.06,32,115,140,P05,A05,21,Độ hiếm B trở lên,-,S-,Có
+K05-V07,Kiếm điện Cong,S,24.2,1.2,26,100,147,P05,A05,18,Độ hiếm B trở lên,-,S-,Có
+K05-V08,Kiếm điện Răng cưa,A,25.5,1.09,27,105,133,P05,A05,19,Độ hiếm B trở lên,giữa,A,Có
+K05-V09,Kiếm điện Phân khúc,S,24.6,1.13,29,100,165,P05,A05,19,Độ hiếm B trở lên,-,S-,Có
+K05-V10,Kiếm điện Sinh vật,SA,26.4,1.1,31,110,147,P05,A05,20,Độ hiếm B trở lên,-,SA-,Có
+K05-V11,Kiếm điện Tinh thể,SSB,27.5,1.2,30,115,154,P05,A05,21,Độ hiếm B trở lên,giữa,SSB,Có
+K06-V01,Đại đao Cỡ nhỏ,E,35.7,0.77,64,117,144,P06,A06,30,Độ hiếm B trở lên,+,E+,Không
+K06-V02,Đại đao Cỡ lớn,SA,52.5,0.52,104,150,178,P06,A06,35,Độ hiếm B trở lên,+,SA+,Có
+K06-V03,Đại đao Trường,A,44.1,0.59,84,130,212,P06,A06,32,Độ hiếm B trở lên,+,A+,Có
+K06-V04,Đại đao Đoản,E,37.8,0.75,68,117,136,P06,A06,29,Độ hiếm B trở lên,+,E+,Không
+K06-V05,Đại đao Mảnh,C,38.6,0.73,64,117,187,P06,A06,30,Độ hiếm B trở lên,+,C+,Không
+K06-V06,Đại đao Bản rộng,SB,48.3,0.57,100,150,170,P06,A06,35,Độ hiếm B trở lên,+,SB+,Có
+K06-V07,Đại đao Cong,SB,46.2,0.65,80,130,178,P06,A06,32,Độ hiếm B trở lên,+,SB+,Có
+K06-V08,Đại đao Răng cưa,S,48.7,0.59,84,136,162,P06,A06,33,Độ hiếm B trở lên,+,S+,Có
+K06-V09,Đại đao Phân khúc,SB,47.0,0.61,88,130,201,P06,A06,33,Độ hiếm B trở lên,+,SB+,Có
+K06-V10,Đại đao Sinh vật,SSC,50.4,0.6,96,143,178,P06,A06,34,Độ hiếm B trở lên,+,SSC+,Có
+K06-V11,Đại đao Tinh thể,???,52.5,0.65,92,150,187,P06,A06,35,Độ hiếm B trở lên,giữa,???,Có
+K07-V01,Trường đao Cỡ nhỏ,F,28.1,0.94,44,112,170,P07,A07,26,Độ hiếm B trở lên,+,F+,Không
+K07-V02,Trường đao Cỡ lớn,SA,41.2,0.64,72,144,210,P07,A07,31,Độ hiếm B trở lên,+,SA+,Có
+K07-V03,Trường đao Trường,B,34.6,0.72,58,125,250,P07,A07,28,Độ hiếm B trở lên,+,B+,Có
+K07-V04,Trường đao Đoản,E,29.7,0.92,47,112,160,P07,A07,25,Độ hiếm B trở lên,+,E+,Không
+K07-V05,Trường đao Mảnh,C,30.4,0.9,44,112,220,P07,A07,26,Độ hiếm B trở lên,giữa,C,Không
+K07-V06,Trường đao Bản rộng,SB,37.9,0.7,69,144,200,P07,A07,31,Độ hiếm B trở lên,+,SB+,Có
+K07-V07,Trường đao Cong,S,36.3,0.8,55,125,210,P07,A07,28,Độ hiếm B trở lên,+,S+,Có
+K07-V08,Trường đao Răng cưa,S,38.3,0.73,58,131,190,P07,A07,29,Độ hiếm B trở lên,+,S+,Có
+K07-V09,Trường đao Phân khúc,SB,37.0,0.75,61,125,236,P07,A07,29,Độ hiếm B trở lên,+,SB+,Có
+K07-V10,Trường đao Sinh vật,SSC,39.6,0.74,66,138,210,P07,A07,30,Độ hiếm B trở lên,giữa,SSC,Có
+K07-V11,Trường đao Tinh thể,SSS,41.2,0.8,63,144,220,P07,A07,31,Độ hiếm B trở lên,giữa,SSS,Có
+K08-V01,Cung lớn Cỡ nhỏ,F,29.8,0.77,36,81,332,P08,A08,10,Độ hiếm B trở lên,+,F+,Không
+K08-V02,Cung lớn Cỡ lớn,SA,43.8,0.52,58,103,410,P08,A08,15,Độ hiếm B trở lên,giữa,SA,Có
+K08-V03,Cung lớn Trường,B,36.8,0.59,47,90,488,P08,A08,12,Độ hiếm B trở lên,+,B+,Có
+K08-V04,Cung lớn Đoản,E,31.5,0.75,38,81,312,P08,A08,9,Độ hiếm B trở lên,giữa,E,Không
+K08-V05,Cung lớn Mảnh,D,32.2,0.73,36,81,429,P08,A08,10,Độ hiếm B trở lên,+,D+,Không
+K08-V06,Cung lớn Bản rộng,S,40.2,0.57,56,103,390,P08,A08,15,Độ hiếm B trở lên,+,S+,Có
+K08-V07,Cung lớn Cong,S,38.5,0.65,45,90,410,P08,A08,12,Độ hiếm B trở lên,+,S+,Có
+K08-V08,Cung lớn Răng cưa,A,40.6,0.59,47,94,370,P08,A08,13,Độ hiếm B trở lên,+,A+,Có
+K08-V09,Cung lớn Phân khúc,S,39.2,0.61,50,90,460,P08,A08,13,Độ hiếm B trở lên,+,S+,Có
+K08-V10,Cung lớn Sinh vật,SA,42.0,0.6,54,99,410,P08,A08,14,Độ hiếm B trở lên,+,SA+,Có
+K08-V11,Cung lớn Tinh thể,SSS,43.8,0.65,52,103,429,P08,A08,15,Độ hiếm B trở lên,-,SSS-,Có
+K09-V01,Cung nhỏ Cỡ nhỏ,F,14.4,1.83,13,76,255,P09,A09,6,Độ hiếm B trở lên,giữa,F,Không
+K09-V02,Cung nhỏ Cỡ lớn,SB,21.2,1.24,21,98,315,P09,A09,11,Độ hiếm B trở lên,-,SB-,Có
+K09-V03,Cung nhỏ Trường,B,17.9,1.4,17,85,375,P09,A09,8,Độ hiếm B trở lên,giữa,B,Có
+K09-V04,Cung nhỏ Đoản,E,15.3,1.78,14,76,240,P09,A09,5,Độ hiếm B trở lên,-,E-,Không
+K09-V05,Cung nhỏ Mảnh,D,15.6,1.74,13,76,330,P09,A09,6,Độ hiếm B trở lên,giữa,D,Không
+K09-V06,Cung nhỏ Bản rộng,S,19.5,1.36,20,98,300,P09,A09,11,Độ hiếm B trở lên,-,S-,Có
+K09-V07,Cung nhỏ Cong,S,18.7,1.55,16,85,315,P09,A09,8,Độ hiếm B trở lên,giữa,S,Có
+K09-V08,Cung nhỏ Răng cưa,A,19.7,1.41,17,89,285,P09,A09,9,Độ hiếm B trở lên,giữa,A,Có
+K09-V09,Cung nhỏ Phân khúc,S,19.0,1.46,18,85,354,P09,A09,9,Độ hiếm B trở lên,giữa,S,Có
+K09-V10,Cung nhỏ Sinh vật,SA,20.4,1.43,19,94,315,P09,A09,10,Độ hiếm B trở lên,-,SA-,Có
+K09-V11,Cung nhỏ Tinh thể,SSB,21.2,1.55,18,98,330,P09,A09,11,Độ hiếm B trở lên,+,SSB+,Có
+K10-V01,Cung lửa Cỡ nhỏ,F,21.2,1.06,20,86,289,P10,A10,10,Độ hiếm B trở lên,giữa,F,Không
+K10-V02,Cung lửa Cỡ lớn,SB,31.2,0.72,32,109,357,P10,A10,15,Độ hiếm B trở lên,giữa,SB,Có
+K10-V03,Cung lửa Trường,B,26.2,0.81,26,95,425,P10,A10,12,Độ hiếm B trở lên,giữa,B,Có
+K10-V04,Cung lửa Đoản,E,22.5,1.03,21,86,272,P10,A10,9,Độ hiếm B trở lên,-,E-,Không
+K10-V05,Cung lửa Mảnh,D,23.0,1.01,20,86,374,P10,A10,10,Độ hiếm B trở lên,giữa,D,Không
+K10-V06,Cung lửa Bản rộng,S,28.7,0.79,31,109,340,P10,A10,15,Độ hiếm B trở lên,giữa,S,Có
+K10-V07,Cung lửa Cong,S,27.5,0.9,25,95,357,P10,A10,12,Độ hiếm B trở lên,giữa,S,Có
+K10-V08,Cung lửa Răng cưa,A,29.0,0.82,26,100,323,P10,A10,13,Độ hiếm B trở lên,+,A+,Có
+K10-V09,Cung lửa Phân khúc,S,28.0,0.85,28,95,401,P10,A10,13,Độ hiếm B trở lên,giữa,S,Có
+K10-V10,Cung lửa Sinh vật,SA,30.0,0.83,30,105,357,P10,A10,14,Độ hiếm B trở lên,giữa,SA,Có
+K10-V11,Cung lửa Tinh thể,SSA,31.2,0.9,29,109,374,P10,A10,15,Độ hiếm B trở lên,-,SSA-,Có
+K11-V01,Cung độc Cỡ nhỏ,F,17.8,1.18,16,86,289,P11,A11,8,Độ hiếm B trở lên,-,F-,Không
+K11-V02,Cung độc Cỡ lớn,SB,26.2,0.8,26,109,357,P11,A11,13,Độ hiếm B trở lên,-,SB-,Có
+K11-V03,Cung độc Trường,B,22.1,0.9,21,95,425,P11,A11,10,Độ hiếm B trở lên,-,B-,Có
+K11-V04,Cung độc Đoản,E,18.9,1.15,17,86,272,P11,A11,7,Độ hiếm B trở lên,-,E-,Không
+K11-V05,Cung độc Mảnh,D,19.3,1.12,16,86,374,P11,A11,8,Độ hiếm B trở lên,-,D-,Không
+K11-V06,Cung độc Bản rộng,S,24.1,0.88,25,109,340,P11,A11,13,Độ hiếm B trở lên,-,S-,Có
+K11-V07,Cung độc Cong,A,23.1,1.0,20,95,357,P11,A11,10,Độ hiếm B trở lên,giữa,A,Có
+K11-V08,Cung độc Răng cưa,A,24.4,0.91,21,100,323,P11,A11,11,Độ hiếm B trở lên,giữa,A,Có
+K11-V09,Cung độc Phân khúc,S,23.5,0.94,22,95,401,P11,A11,11,Độ hiếm B trở lên,-,S-,Có
+K11-V10,Cung độc Sinh vật,SA,25.2,0.92,24,105,357,P11,A11,12,Độ hiếm B trở lên,-,SA-,Có
+K11-V11,Cung độc Tinh thể,SSB,26.2,1.0,23,109,374,P11,A11,13,Độ hiếm B trở lên,giữa,SSB,Có
+K12-V01,Thương Cỡ nhỏ,F,22.9,1.12,36,104,187,P12,A12,22,Độ hiếm B trở lên,+,F+,Không
+K12-V02,Thương Cỡ lớn,SA,33.8,0.76,58,132,231,P12,A12,27,Độ hiếm B trở lên,giữa,SA,Có
+K12-V03,Thương Trường,B,28.4,0.85,47,115,275,P12,A12,24,Độ hiếm B trở lên,giữa,B,Có
+K12-V04,Thương Đoản,E,24.3,1.09,38,104,176,P12,A12,21,Độ hiếm B trở lên,giữa,E,Không
+K12-V05,Thương Mảnh,D,24.8,1.06,36,104,242,P12,A12,22,Độ hiếm B trở lên,+,D+,Không
+K12-V06,Thương Bản rộng,SB,31.0,0.84,56,132,220,P12,A12,27,Độ hiếm B trở lên,giữa,SB,Có
+K12-V07,Thương Cong,S,29.7,0.95,45,115,231,P12,A12,24,Độ hiếm B trở lên,+,S+,Có
+K12-V08,Thương Răng cưa,A,31.3,0.86,47,121,209,P12,A12,25,Độ hiếm B trở lên,+,A+,Có
+K12-V09,Thương Phân khúc,S,30.2,0.89,50,115,260,P12,A12,25,Độ hiếm B trở lên,+,S+,Có
+K12-V10,Thương Sinh vật,SA,32.4,0.87,54,127,231,P12,A12,26,Độ hiếm B trở lên,giữa,SA,Có
+K12-V11,Thương Tinh thể,SSA,33.8,0.95,52,132,242,P12,A12,27,Độ hiếm B trở lên,+,SSA+,Có
+K13-V01,Rìu Cỡ nhỏ,F,30.6,0.83,52,112,123,P13,A13,27,Độ hiếm B trở lên,+,F+,Không
+K13-V02,Rìu Cỡ lớn,SA,45.0,0.56,84,144,152,P13,A13,32,Độ hiếm B trở lên,+,SA+,Có
+K13-V03,Rìu Trường,B,37.8,0.63,68,125,181,P13,A13,29,Độ hiếm B trở lên,+,B+,Có
+K13-V04,Rìu Đoản,E,32.4,0.8,55,112,116,P13,A13,26,Độ hiếm B trở lên,+,E+,Không
+K13-V05,Rìu Mảnh,D,33.1,0.78,52,112,160,P13,A13,27,Độ hiếm B trở lên,+,D+,Không
+K13-V06,Rìu Bản rộng,SB,41.4,0.62,81,144,145,P13,A13,32,Độ hiếm B trở lên,giữa,SB,Có
+K13-V07,Rìu Cong,S,39.6,0.7,65,125,152,P13,A13,29,Độ hiếm B trở lên,+,S+,Có
+K13-V08,Rìu Răng cưa,S,41.8,0.64,68,131,138,P13,A13,30,Độ hiếm B trở lên,+,S+,Có
+K13-V09,Rìu Phân khúc,SB,40.3,0.66,72,125,171,P13,A13,30,Độ hiếm B trở lên,giữa,SB,Có
+K13-V10,Rìu Sinh vật,SA,43.2,0.64,78,138,152,P13,A13,31,Độ hiếm B trở lên,+,SA+,Có
+K13-V11,Rìu Tinh thể,SSS,45.0,0.7,75,144,160,P13,A13,32,Độ hiếm B trở lên,giữa,SSS,Có
+K14-V01,Búa Cỡ nhỏ,E,34.0,0.71,72,135,110,P14,A14,33,Độ hiếm B trở lên,+,E+,Không
+K14-V02,Búa Cỡ lớn,SA,50.0,0.48,117,172,136,P14,A14,38,Độ hiếm B trở lên,+,SA+,Có
+K14-V03,Búa Trường,B,42.0,0.54,94,150,162,P14,A14,35,Độ hiếm B trở lên,+,B+,Có
+K14-V04,Búa Đoản,E,36.0,0.69,76,135,104,P14,A14,32,Độ hiếm B trở lên,+,E+,Không
+K14-V05,Búa Mảnh,C,36.8,0.67,72,135,143,P14,A14,33,Độ hiếm B trở lên,+,C+,Không
+K14-V06,Búa Bản rộng,SB,46.0,0.53,112,172,130,P14,A14,38,Độ hiếm B trở lên,+,SB+,Có
+K14-V07,Búa Cong,S,44.0,0.6,90,150,136,P14,A14,35,Độ hiếm B trở lên,+,S+,Có
+K14-V08,Búa Răng cưa,S,46.4,0.55,94,158,124,P14,A14,36,Độ hiếm B trở lên,+,S+,Có
+K14-V09,Búa Phân khúc,SB,44.8,0.56,99,150,153,P14,A14,36,Độ hiếm B trở lên,+,SB+,Có
+K14-V10,Búa Sinh vật,SSC,48.0,0.55,108,165,136,P14,A14,37,Độ hiếm B trở lên,giữa,SSC,Có
+K14-V11,Búa Tinh thể,SSS,50.0,0.6,103,172,143,P14,A14,38,Độ hiếm B trở lên,+,SSS+,Có
+K15-V01,Trượng Cỡ nhỏ,F,18.7,0.94,14,90,272,P15,A15,8,Độ hiếm B trở lên,-,F-,Không
+K15-V02,Trượng Cỡ lớn,SB,27.5,0.64,23,115,336,P15,A15,13,Độ hiếm B trở lên,-,SB-,Có
+K15-V03,Trượng Trường,C,23.1,0.72,19,100,400,P15,A15,10,Độ hiếm B trở lên,-,C-,Không
+K15-V04,Trượng Đoản,F,19.8,0.92,15,90,256,P15,A15,7,Độ hiếm B trở lên,-,F-,Không
+K15-V05,Trượng Mảnh,D,20.2,0.9,14,90,352,P15,A15,8,Độ hiếm B trở lên,-,D-,Không
+K15-V06,Trượng Bản rộng,A,25.3,0.7,22,115,320,P15,A15,13,Độ hiếm B trở lên,-,A-,Có
+K15-V07,Trượng Cong,A,24.2,0.8,18,100,336,P15,A15,10,Độ hiếm B trở lên,-,A-,Có
+K15-V08,Trượng Răng cưa,A,25.5,0.73,19,105,304,P15,A15,11,Độ hiếm B trở lên,-,A-,Có
+K15-V09,Trượng Phân khúc,A,24.6,0.75,20,100,378,P15,A15,11,Độ hiếm B trở lên,giữa,A,Có
+K15-V10,Trượng Sinh vật,SA,26.4,0.74,22,110,336,P15,A15,12,Độ hiếm B trở lên,-,SA-,Có
+K15-V11,Trượng Tinh thể,SSB,27.5,0.8,21,115,352,P15,A15,13,Độ hiếm B trở lên,-,SSB-,Có
+K16-V01,Dao găm Cỡ nhỏ,F,10.2,2.36,10,63,76,P16,A16,5,Độ hiếm B trở lên,-,F-,Không
+K16-V02,Dao găm Cỡ lớn,S,15.0,1.6,16,80,94,P16,A16,10,Độ hiếm B trở lên,-,S-,Có
+K16-V03,Dao găm Trường,C,12.6,1.8,13,70,112,P16,A16,7,Độ hiếm B trở lên,-,C-,Không
+K16-V04,Dao găm Đoản,F,10.8,2.3,10,63,72,P16,A16,4,Độ hiếm B trở lên,-,F-,Không
+K16-V05,Dao găm Mảnh,E,11.0,2.24,10,63,99,P16,A16,5,Độ hiếm B trở lên,-,E-,Không
+K16-V06,Dao găm Bản rộng,A,13.8,1.76,15,80,90,P16,A16,10,Độ hiếm B trở lên,-,A-,Có
+K16-V07,Dao găm Cong,A,13.2,2.0,12,70,94,P16,A16,7,Độ hiếm B trở lên,-,A-,Có
+K16-V08,Dao găm Răng cưa,A,13.9,1.82,13,74,86,P16,A16,8,Độ hiếm B trở lên,-,A-,Có
+K16-V09,Dao găm Phân khúc,A,13.4,1.88,13,70,106,P16,A16,8,Độ hiếm B trở lên,-,A-,Có
+K16-V10,Dao găm Sinh vật,SB,14.4,1.84,14,77,94,P16,A16,9,Độ hiếm B trở lên,-,SB-,Có
+K16-V11,Dao găm Tinh thể,SSC,15.0,2.0,14,80,99,P16,A16,10,Độ hiếm B trở lên,-,SSC-,Có
